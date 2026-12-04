@@ -1,17 +1,17 @@
-:trophy: FINAL RESULTS: JACK RABBIT JUNCTION (November 20, 2026) :trophy:
+:trophy: FINAL RESULTS: TEAL GARDENS (November 28, 2026) :trophy:
 The week is up, the dust has settled on the fairways, and the final scores are officially locked in.
 
-No scores were submitted for **Jack Rabbit Junction** this week. We'll catch them next time!
+No scores were submitted for **Teal Gardens** this week. We'll catch them next time!
 
-:deciduous_tree: NEW WEEKLY CHALLENGE: TEAL GARDENS :man_golfing:
-Find your zen among the Asian-inspired ponds and bamboo forests of Teal Gardens. This tranquil layout demands precise iron play to navigate the stunning water features.
+:deciduous_tree: NEW WEEKLY CHALLENGE: INDIGO MOUND :man_golfing:
+Enjoy the autumn harvest vibes and tall native grasses of Indigo Mound. The rustic farm setting features wide fairways, but missing them will cost you dearly.
 
-:golf: Course:   Teal Gardens
+:golf: Course:   Indigo Mound
 :video_game: Game:     Golden Tee Unplugged 2019
-:calendar: Season:   Season 6 · Week 2 of 6
-:alarm_clock: Deadline: Friday, December 4th @ 12:00 PM ET
+:calendar: Season:   Season 6 · Week 3 of 6
+:alarm_clock: Deadline: Friday, December 11th @ 12:00 PM ET
 
-PRO-TIP: The bamboo shoots are incredibly dense, so keep your ball strictly in the fairway to maintain a clear line of sight to the pin.
+PRO-TIP: The tall native grass acts like a wall, so club up heavily if you find yourself off the fairway.
 
 :bar_chart: View the Live Leaderboard:
 https://vpinhub.github.io/gt/#weekly
