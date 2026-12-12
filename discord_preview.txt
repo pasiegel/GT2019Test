@@ -1,17 +1,17 @@
-:trophy: FINAL RESULTS: TEAL GARDENS (November 28, 2026) :trophy:
+:trophy: FINAL RESULTS: INDIGO MOUND (December 4, 2026) :trophy:
 The week is up, the dust has settled on the fairways, and the final scores are officially locked in.
 
-No scores were submitted for **Teal Gardens** this week. We'll catch them next time!
+No scores were submitted for **Indigo Mound** this week. We'll catch them next time!
 
-:deciduous_tree: NEW WEEKLY CHALLENGE: INDIGO MOUND :man_golfing:
-Enjoy the autumn harvest vibes and tall native grasses of Indigo Mound. The rustic farm setting features wide fairways, but missing them will cost you dearly.
+:deciduous_tree: NEW WEEKLY CHALLENGE: RUSTIC BRIDGE :man_golfing:
+Enjoy the peaceful autumn creeks and wooden bridges of Rustic Bridge. This beautiful countryside layout requires excellent distance control to avoid the winding waterways.
 
-:golf: Course:   Indigo Mound
+:golf: Course:   Rustic Bridge
 :video_game: Game:     Golden Tee Unplugged 2019
-:calendar: Season:   Season 6 · Week 3 of 6
-:alarm_clock: Deadline: Friday, December 11th @ 12:00 PM ET
+:calendar: Season:   Season 6 · Week 4 of 6
+:alarm_clock: Deadline: Friday, December 18th @ 12:00 PM ET
 
-PRO-TIP: The tall native grass acts like a wall, so club up heavily if you find yourself off the fairway.
+PRO-TIP: The greens are small and heavily sloped, making proximity to the hole absolutely vital for securing birdies.
 
 :bar_chart: View the Live Leaderboard:
 https://vpinhub.github.io/gt/#weekly
