@@ -5,7 +5,7 @@
   },
   "current_season": {
     "number": 6,
-    "week": 4
+    "week": 5
   },
   "season_standings": {},
   "seasons": [
@@ -129,16 +129,27 @@
     }
   ],
   "current": {
-    "course": "Rustic Bridge",
+    "course": "Pembroke Links",
     "game": "Golden Tee Unplugged 2019",
     "game_year": "2019",
     "season": 6,
-    "season_week": 4,
-    "start": "2026-12-12T08:31:53",
-    "end": "2026-12-18T16:00:00",
-    "deadline_text": "Friday, December 18th @ 12:00 PM ET"
+    "season_week": 5,
+    "start": "2026-12-18T20:49:53",
+    "end": "2026-12-25T16:00:00",
+    "deadline_text": "Friday, December 25th @ 12:00 PM ET"
   },
   "history": [
+    {
+      "week_start": "2026-12-12",
+      "course": "Rustic Bridge",
+      "game": "Golden Tee Unplugged 2019",
+      "season": 6,
+      "season_week": 4,
+      "start": "2026-12-12T08:31:53",
+      "end": "2026-12-18T16:00:00",
+      "results": [],
+      "winner": null
+    },
     {
       "week_start": "2026-12-04",
       "course": "Indigo Mound",
@@ -1211,6 +1222,7 @@
     "Jack Rabbit Junction",
     "Teal Gardens",
     "Indigo Mound",
-    "Rustic Bridge"
+    "Rustic Bridge",
+    "Pembroke Links"
   ]
 }
