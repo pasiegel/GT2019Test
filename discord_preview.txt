@@ -1,17 +1,17 @@
-:trophy: FINAL RESULTS: RUSTIC BRIDGE (December 12, 2026) :trophy:
+:trophy: FINAL RESULTS: PEMBROKE LINKS (December 18, 2026) :trophy:
 The week is up, the dust has settled on the fairways, and the final scores are officially locked in.
 
-No scores were submitted for **Rustic Bridge** this week. We'll catch them next time!
+No scores were submitted for **Pembroke Links** this week. We'll catch them next time!
 
-:deciduous_tree: NEW WEEKLY CHALLENGE: PEMBROKE LINKS :man_golfing:
-Brave the coastal storms and thick fescue of Pembroke Links. This authentic British layout requires immense creativity to navigate the rolling fairways and howling winds.
+:deciduous_tree: NEW WEEKLY CHALLENGE: PEARL LAGOON :man_golfing:
+Island hop your way through the tropical, over-water shots of Pearl Lagoon. The stunning blue waters are everywhere, waiting to swallow up any mishit golf balls.
 
-:golf: Course:   Pembroke Links
+:golf: Course:   Pearl Lagoon
 :video_game: Game:     Golden Tee Unplugged 2019
-:calendar: Season:   Season 6 · Week 5 of 6
-:alarm_clock: Deadline: Friday, December 25th @ 12:00 PM ET
+:calendar: Season:   Season 6 · Week 6 of 6
+:alarm_clock: Deadline: Friday, January 1st @ 12:00 PM ET
 
-PRO-TIP: Keep your trajectory low and hit stingers to cheat the heavy winds coming off the coastal waters.
+PRO-TIP: Don't let the beautiful water distract you; check the wind carefully before attempting any risky shortcuts over the lagoon.
 
 :bar_chart: View the Live Leaderboard:
 https://vpinhub.github.io/gt/#weekly

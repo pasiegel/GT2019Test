@@ -5,7 +5,7 @@
   },
   "current_season": {
     "number": 6,
-    "week": 5
+    "week": 6
   },
   "season_standings": {},
   "seasons": [
@@ -129,16 +129,27 @@
     }
   ],
   "current": {
-    "course": "Pembroke Links",
+    "course": "Pearl Lagoon",
     "game": "Golden Tee Unplugged 2019",
     "game_year": "2019",
     "season": 6,
-    "season_week": 5,
-    "start": "2026-12-18T20:49:53",
-    "end": "2026-12-25T16:00:00",
-    "deadline_text": "Friday, December 25th @ 12:00 PM ET"
+    "season_week": 6,
+    "start": "2026-12-25T21:38:53",
+    "end": "2027-01-01T16:00:00",
+    "deadline_text": "Friday, January 1st @ 12:00 PM ET"
   },
   "history": [
+    {
+      "week_start": "2026-12-18",
+      "course": "Pembroke Links",
+      "game": "Golden Tee Unplugged 2019",
+      "season": 6,
+      "season_week": 5,
+      "start": "2026-12-18T20:49:53",
+      "end": "2026-12-25T16:00:00",
+      "results": [],
+      "winner": null
+    },
     {
       "week_start": "2026-12-12",
       "course": "Rustic Bridge",
@@ -1223,6 +1234,7 @@
     "Teal Gardens",
     "Indigo Mound",
     "Rustic Bridge",
-    "Pembroke Links"
+    "Pembroke Links",
+    "Pearl Lagoon"
   ]
 }
