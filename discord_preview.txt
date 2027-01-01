@@ -1,17 +1,17 @@
-:trophy: FINAL RESULTS: PEMBROKE LINKS (December 18, 2026) :trophy:
+:trophy: FINAL RESULTS: PEARL LAGOON (December 25, 2026) :trophy:
 The week is up, the dust has settled on the fairways, and the final scores are officially locked in.
 
-No scores were submitted for **Pembroke Links** this week. We'll catch them next time!
+No scores were submitted for **Pearl Lagoon** this week. We'll catch them next time!
 
-:deciduous_tree: NEW WEEKLY CHALLENGE: PEARL LAGOON :man_golfing:
-Island hop your way through the tropical, over-water shots of Pearl Lagoon. The stunning blue waters are everywhere, waiting to swallow up any mishit golf balls.
+:deciduous_tree: NEW WEEKLY CHALLENGE: MAYFIELD :man_golfing:
+Head out to the countryside for a relaxed but deceptively tricky round at Mayfield. The open farm fields provide a false sense of security before you reach the heavily sloped greens.
 
-:golf: Course:   Pearl Lagoon
+:golf: Course:   Mayfield
 :video_game: Game:     Golden Tee Unplugged 2019
-:calendar: Season:   Season 6 · Week 6 of 6
-:alarm_clock: Deadline: Friday, January 1st @ 12:00 PM ET
+:calendar: Season:   Season 7 · Week 1 of 6
+:alarm_clock: Deadline: Friday, January 8th @ 12:00 PM ET
 
-PRO-TIP: Don't let the beautiful water distract you; check the wind carefully before attempting any risky shortcuts over the lagoon.
+PRO-TIP: The wide fairways are inviting, but you must leave your approach shots on the correct side of the pin to avoid three-putts.
 
 :bar_chart: View the Live Leaderboard:
 https://vpinhub.github.io/gt/#weekly
